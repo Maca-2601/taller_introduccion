@@ -2,13 +2,13 @@
 Sistema de Ejercicios de Algoritmos
 
 ## 📁 ESTRUCTURA DEL PROYECTO
-taller_introduccion/
+```taller_introduccion/
 ├── main.py              # Menú principal del taller
 ├── parte1.py            # Operaciones O(1) y búsqueda binaria
 ├── parte2.py            # Búsqueda lineal e inserción ordenada
 ├── parte3.py            # Comparaciones de tiempo, memoria y gráficas
 ├── README.md            # Este archivo
-└── informe.txt          # Informe con resultados y conclusiones
+└── informe.txt          # Informe con resultados y conclusiones```
 
 ## 🚀 INSTRUCCIONES DE INSTALACIÓN Y EJECUCIÓN
 
